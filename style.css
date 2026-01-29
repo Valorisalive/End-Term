@@ -1,0 +1,303 @@
+/* ========================= */
+/* Dynamic Background States */
+/* ========================= */
+
+body {
+  transition: background-image 0.6s ease;
+}
+
+/* Default gameplay background */
+body.bg-default {
+  background:
+    linear-gradient(rgba(2, 6, 23, 0.75), rgba(2, 6, 23, 0.75)),
+    url("https://wallpapercave.com/wp/wp5765811.jpg")
+    center / cover no-repeat;
+}
+
+/* Success background (>50% accuracy) */
+body.bg-success {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://wallpapercave.com/wp/wp3420480.jpg")
+    center / cover no-repeat;
+}
+
+/* Failure background (≤50% accuracy) */
+body.bg-failure {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("https://wallpapercave.com/wp/wp10516973.jpg")
+    center / cover no-repeat;
+}
+
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Page Background */
+body {
+  background: linear-gradient(135deg, #0b1320, #020617);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* ========================= */
+/* Main App Container */
+/* ========================= */
+.app {
+  background: linear-gradient(
+    180deg,
+    #0f2a44,
+    #0b1f33
+  );
+  width: 100%;
+  max-width: 640px;       /* Bigger overall box */
+  padding: 40px;         /* More inner space */
+  border-radius: 26px;
+  box-shadow:
+    0 35px 80px rgba(0, 0, 0, 0.85),
+    inset 0 0 0 2px rgba(212, 175, 55, 0.6);
+}
+
+/* ========================= */
+/* Headings */
+/* ========================= */
+h1 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #d4af37;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ========================= */
+/* Question Box */
+/* ========================= */
+h2 {
+  background: linear-gradient(
+    135deg,
+    #f5d76e,
+    #d4af37
+  );
+  padding: 26px;           /* Bigger question box */
+  border-radius: 18px;
+  font-size: 24px;
+  line-height: 1.5;
+  margin: 26px 0;
+  color: #0b1f33;
+  box-shadow:
+    inset 0 0 0 3px #000000,
+    0 14px 36px rgba(0, 0, 0, 0.6);
+}
+
+/* ========================= */
+/* Buttons */
+/* ========================= */
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    #d4af37,
+    #f5d76e
+  );
+  color: #0b1f33;
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: inset 0 0 0 2px #000000;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 0 0 2px #000000,
+    0 16px 40px rgba(212, 175, 55, 0.6);
+}
+
+button:disabled {
+  background: #6b7280;
+  color: #e5e7eb;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* ========================= */
+/* Options */
+/* ========================= */
+.option {
+  background: linear-gradient(
+    135deg,
+    #0f2a44,
+    #0b1f33
+  );
+  padding: 20px;           /* Bigger click area */
+  border-radius: 18px;
+  margin-top: 16px;        /* More spacing */
+  cursor: pointer;
+  color: #f5d76e;
+  font-weight: 600;
+  font-size: 16px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  box-shadow: inset 0 0 0 2px #000000;
+}
+
+.option:hover {
+  transform: scale(1.01);
+  box-shadow:
+    inset 0 0 0 2px #000000,
+    0 10px 26px rgba(0, 0, 0, 0.5);
+}
+
+/* Correct / Wrong */
+.option.correct {
+  background: linear-gradient(
+    135deg,
+    #f5d76e,
+    #d4af37
+  );
+  color: #0b1f33;
+  box-shadow: 0 0 28px rgba(212, 175, 55, 0.85);
+}
+
+.option.wrong {
+  background: linear-gradient(
+    135deg,
+    #7f1d1d,
+    #991b1b
+  );
+  color: #ffffff;
+}
+
+/* ========================= */
+/* Timer */
+/* ========================= */
+.timer {
+  text-align: center;
+  margin: 16px 0;
+  font-weight: bold;
+  font-size: 16px;
+  color: #f5d76e;
+}
+
+/* ========================= */
+/* HUD / Info Text */
+/* ========================= */
+.app p,
+.app > div {
+  color: #ffffff;
+}
+
+/* ========================= */
+/* Category Buttons */
+/* ========================= */
+.categories {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.categories button:last-child {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  color: #ffffff;
+}
+
+/* ========================= */
+/* Result Screen */
+/* ========================= */
+.result-screen {
+  background: url("https://imgs.search.brave.com/KlcoaGmxFZnmZ9pPvg3p6pFsr-r4LayT2w5BLecdDu4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzVhLzYy/L2ZhLzVhNjJmYWI4ZmU0YjcxODAwMjllOGVlZjc4OTlkYzc2LmpwZw")
+    center / cover no-repeat;
+  min-height: 460px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ========================= */
+/* Minimal Result Overlay */
+/* ========================= */
+
+.result-screen {
+  background: inherit;
+  min-height: 460px;
+  border-radius: 22px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Floating glass panel */
+.result-minimal {
+  width: 100%;
+  max-width: 520px;
+  padding: 20px 26px;
+  border-radius: 18px;
+  text-align: center;
+
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.result-minimal h1 {
+  color: #f5d76e;
+  font-size: 30px;
+  margin-bottom: 8px;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
+}
+
+.result-minimal p {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.result-minimal button {
+  margin-top: 10px;
+}
+
+
+.final-score {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+/* ========================= */
+/* Subtle Accent Glow */
+/* ========================= */
+.app:focus-within {
+  box-shadow:
+    0 0 0 2px rgba(212, 175, 55, 0.6),
+    0 0 40px rgba(153, 27, 2)
+}
+
+/* ========================= */
+/* Remove App Card on Result */
+/* ========================= */
+
+body.show-result .app {
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 0;
+}
